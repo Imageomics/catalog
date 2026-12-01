@@ -20,9 +20,9 @@ identifiers:
   - description: "The GitHub release URL of tag v5.1.0."
     type: url
     value: "https://github.com/Imageomics/catalog/releases/tag/v5.1.0"
-  - description: "The GitHub URL of the commit tagged with v5.0.1."
+  - description: "The GitHub URL of the commit tagged with v5.1.0."
     type: url
-    value: "https://github.com/Imageomics/catalog/tree/53f860cb1017e9190ee04fdac3c61f3413cbee60" # Update on release
+    value: "https://github.com/Imageomics/catalog/tree/d2f4a0cd0d21ab62647cdae29fb0c334d4daeb79" # Update on release
 keywords:
   - imageomics
   - code
